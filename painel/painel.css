@@ -1,0 +1,26 @@
+*{box-sizing:border-box}
+[hidden]{display:none !important}
+body{margin:0;min-height:100vh;background:#050505;color:#fff;font:16px/1.5 Arial,Helvetica,sans-serif}
+main{width:100%;max-width:760px;margin:0 auto;padding:40px 20px}
+main:empty{display:none}
+h1{font-size:1.6rem;margin:0 0 20px}
+h2{font-size:1.1rem;margin:28px 0 12px;color:#8fd4ff}
+p{margin:0 0 12px;color:#b8c2cc}
+form.login{max-width:380px;margin:8vh auto 0}
+label{display:block;margin:0 0 6px;color:#b8c2cc}
+input{width:100%;padding:11px 12px;margin:0 0 16px;font:inherit;color:#fff;background:#0e141b;border:1px solid #37536b;border-radius:10px}
+button{padding:11px 20px;font:inherit;font-weight:700;color:#fff;background:#1f6fd8;border:0;border-radius:10px;cursor:pointer}
+button.leve{background:#1a2733}
+button:disabled,input:disabled{opacity:.5;cursor:default}
+:focus-visible{outline:2px solid #8fd4ff;outline-offset:2px}
+.topo{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+.topo h1{margin:0}
+.conta{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between;padding:16px;margin:0 0 12px;background:#0e141b;border:1px solid #223443;border-radius:14px}
+.conta>div:first-child{flex:1 1 260px;min-width:0;overflow-wrap:anywhere}
+.conta strong{display:block}
+.conta span{display:block;color:#b8c2cc;font-size:.92rem}
+.acoes{display:flex;gap:10px;align-items:center}
+.acoes label{margin:0;font-size:.92rem}
+.acoes input{width:76px;margin:0}
+.aviso{min-height:1.5em;margin:16px 0;font-weight:700;color:#8fe3a8}
+.aviso.erro{color:#ff9d9d}
