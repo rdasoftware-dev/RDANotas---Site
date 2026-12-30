@@ -22,15 +22,37 @@
         <div class="container">
             <article class="sobre-conteudo rdanotas">
                 <h1>Política de Privacidade do RDANotas</h1>
-                <p>Última atualização: 28 de dezembro de 2026.</p>
+                <p>Última atualização: 29 de dezembro de 2026.</p>
                 <p>Esta política explica quais dados o aplicativo <a href="../">RDANotas</a>, da RDA Software, acessa, como os usa, onde os guarda e como você pode apagá-los.</p>
 
                 <h2>Resumo</h2>
                 <ul>
                     <li>Suas notas ficam no seu computador e, se você autorizar, no seu próprio Google Drive.</li>
-                    <li>A RDA Software não recebe as suas notas, o seu e-mail nem a sua autorização do Google.</li>
+                    <li>A RDA Software não recebe as suas notas nem a sua autorização do Google.</li>
+                    <li>Para usar o aplicativo, você pede a liberação com seu nome e e-mail e depois entra com e-mail e senha. O servidor da RDA Software guarda o pedido, a conta e os aparelhos registrados.</li>
                     <li>O aplicativo não tem anúncios nem ferramentas de estatística ou rastreamento.</li>
                 </ul>
+
+                <h2>Pedido de liberação</h2>
+                <p>Quem instala o aplicativo precisa pedir a liberação de uso. Ao enviar o pedido, o servidor da RDA Software recebe e guarda:</p>
+                <ul>
+                    <li>o nome e o e-mail que você digitar;</li>
+                    <li>o nome do computador e o sistema usado (por exemplo, Linux ou Windows);</li>
+                    <li>a data do pedido;</li>
+                    <li>um código calculado a partir do endereço IP, usado para limitar pedidos repetidos e apagado depois de 2 dias.</li>
+                </ul>
+                <p>Esses dados servem para identificar quem pediu, liberar o uso e definir em quantos aparelhos o e-mail pode ser usado. Um pedido que não for autorizado é apagado depois de 60 dias.</p>
+
+                <h2>Conta do RDANotas</h2>
+                <p>A conta nasce do seu pedido, ou é criada pela RDA Software, e serve para confirmar quem usa o aplicativo. Quando o uso é liberado, avisamos por e-mail. No primeiro acesso e em cada aparelho novo, enviamos um e-mail com números para você confirmar. O servidor guarda:</p>
+                <ul>
+                    <li><strong>Conta:</strong> o e-mail, o nome, a senha em forma cifrada, que não permite ler a senha original, a situação da liberação e a quantidade de aparelhos permitida.</li>
+                    <li><strong>Aparelhos registrados:</strong> o nome do aparelho, o sistema e as datas de registro e de último uso. O segredo que identifica o aparelho é guardado apenas como código de verificação.</li>
+                    <li><strong>Pedidos de confirmação e segurança:</strong> data, resultado e códigos calculados a partir do e-mail e do endereço IP, usados para limitar pedidos e bloquear tentativas indevidas.</li>
+                    <li><strong>Sessões:</strong> datas de entrada e de último uso, e códigos de verificação. Sessões sem uso por 60 dias são apagadas.</li>
+                    <li><strong>Registro de ações:</strong> entradas, registro de aparelhos e mudanças na conta, com data.</li>
+                </ul>
+                <p>As notas não são enviadas a esse servidor.</p>
 
                 <h2>Dados do Google que o aplicativo acessa</h2>
                 <p>A conexão com o Google é opcional e só acontece depois que você a autoriza na página do Google. O aplicativo acessa:</p>
@@ -41,17 +63,25 @@
                 </ul>
 
                 <h2>Como os dados são usados</h2>
-                <p>Os dados são usados somente para salvar as suas notas no seu Google Drive e mantê-las iguais nos computadores em que você usa o RDANotas. O arquivo enviado contém o texto e a formatação das notas, além de nome, título, cor, itens marcados, posição e tamanho das janelas.</p>
+                <p>Os dados da conta são usados somente para permitir a entrada no aplicativo e protegê-lo contra uso indevido. Os dados do Google são usados somente para salvar as suas notas no seu Google Drive e mantê-las iguais nos computadores em que você usa o RDANotas. O arquivo enviado contém o texto e a formatação das notas, além de nome, título, cor, itens marcados, posição e tamanho das janelas.</p>
 
                 <h2>Onde os dados ficam guardados</h2>
                 <ul>
                     <li><strong>No seu computador:</strong> as notas, as preferências, o e-mail da conta conectada, a autorização do Google e uma cópia da última versão sincronizada ficam na sua pasta de usuário. O arquivo da autorização só pode ser lido pelo seu usuário do sistema. Esses arquivos não são criptografados pelo aplicativo.</li>
+                    <li><strong>No cofre de senhas do sistema:</strong> a entrada na conta do RDANotas e o segredo do aparelho. No Linux, se o cofre não estiver disponível, ficam em um arquivo que só o seu usuário lê.</li>
+                    <li><strong>No servidor da RDA Software:</strong> os dados da conta descritos acima, em banco de dados da Neon na região de São Paulo.</li>
                     <li><strong>No seu Google Drive:</strong> o arquivo "notas.json", dentro da pasta "RDANotas".</li>
                 </ul>
-                <p>A comunicação com o Google é feita por conexão segura (HTTPS), diretamente entre o seu computador e o Google.</p>
+                <p>A comunicação com o Google é feita por conexão segura (HTTPS), diretamente entre o seu computador e o Google. A comunicação com o servidor da RDA Software também usa HTTPS.</p>
 
                 <h2>Compartilhamento</h2>
-                <p>O RDANotas não vende nem compartilha os seus dados. Eles são enviados apenas ao Google, para o funcionamento descrito acima, e não são usados para publicidade nem para treinar modelos de inteligência artificial. O tratamento feito pelo Google segue a <a href="https://policies.google.com/privacy?hl=pt-BR">Política de Privacidade do Google</a>.</p>
+                <p>O RDANotas não vende os seus dados. As notas são enviadas apenas ao Google, se você autorizar. Os dados da conta passam por empresas que prestam serviço à RDA Software, só para o funcionamento da conta:</p>
+                <ul>
+                    <li><strong>Neon:</strong> banco de dados.</li>
+                    <li><strong>Cloudflare:</strong> servidor que recebe os pedidos do aplicativo, inclusive o endereço IP da conexão.</li>
+                    <li><strong>Resend:</strong> envio dos e-mails de confirmação e de liberação.</li>
+                </ul>
+                <p>Essas empresas podem processar dados fora do Brasil. Os dados não são usados para publicidade nem para treinar modelos de inteligência artificial. O tratamento feito pelo Google segue a <a href="https://policies.google.com/privacy?hl=pt-BR">Política de Privacidade do Google</a>.</p>
 
                 <h2>Uso limitado dos dados do Google</h2>
                 <p>O uso e a transferência, pelo RDANotas, de informações recebidas das APIs do Google seguem a <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados do Usuário dos Serviços de API do Google</a>, inclusive os requisitos de Uso Limitado.</p>
@@ -63,7 +93,14 @@
                     <li><strong>Apagar as notas do Drive:</strong> desconecte o aplicativo, exclua a pasta "RDANotas" no Google Drive e esvazie a lixeira.</li>
                     <li><strong>Apagar os dados do computador:</strong> feche o aplicativo e exclua a pasta <code>~/.local/share/RDA/Notas</code> no Linux ou <code>%APPDATA%\RDA\Notas</code> no Windows. Desinstalar o aplicativo não apaga essa pasta.</li>
                 </ul>
-                <p>Os dados permanecem guardados até que você os apague.</p>
+                <h2>Prazos e exclusão da conta</h2>
+                <ul>
+                    <li>Pedidos não autorizados são apagados depois de 60 dias.</li>
+                    <li>A conta e os aparelhos registrados ficam guardados enquanto a conta existir. Aparelhos retirados são apagados depois de 90 dias.</li>
+                    <li>Os pedidos de confirmação são apagados depois de 8 dias, e o registro de ações, depois de 1 ano.</li>
+                    <li><strong>Para excluir a conta,</strong> ou para ver e corrigir os seus dados, escreva para <a href="mailto:contato@rdasoftware.com.br">contato@rdasoftware.com.br</a> usando o e-mail da conta. A exclusão apaga o e-mail, o nome, a senha e os aparelhos. O registro de ações mantém só um código interno, até o fim do prazo.</li>
+                    <li>As notas no computador e no Google Drive permanecem até que você as apague. Excluir a conta não apaga as notas.</li>
+                </ul>
 
                 <h2>Mudanças nesta política</h2>
                 <p>Se o aplicativo passar a usar dados de outra forma, esta página será atualizada, com nova data no início do texto.</p>
